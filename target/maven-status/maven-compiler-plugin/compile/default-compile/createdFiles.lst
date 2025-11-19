@@ -1,0 +1,9 @@
+ec\edu\uta\grupo3\grupo04\connection\Conexion.class
+ec\edu\uta\grupo3\grupo04\resources\JakartaEE10Resource.class
+ec\edu\uta\grupo3\grupo04\servlet\SvEstudiante.class
+ec\edu\uta\grupo3\grupo04\utils\ApiCliente.class
+ec\edu\uta\grupo3\grupo04\utils\CorsFilter.class
+ec\edu\uta\grupo3\grupo04\JakartaRestConfiguration.class
+ec\edu\uta\grupo3\grupo04\daos\EstudianteDAO.class
+ec\edu\uta\grupo3\grupo04\models\Estudiante.class
+ec\edu\uta\grupo3\grupo04\servlet\SvEstudiantes1.class
